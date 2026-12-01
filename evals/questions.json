@@ -1,0 +1,12 @@
+[
+  {"question": "Which gene changes are common drivers in lung adenocarcinoma?", "expected_sources": ["04_egfr_lung_cancer", "03_kras"]},
+  {"question": "How do PARP inhibitors work in BRCA-deficient tumors?", "expected_sources": ["05_brca1_brca2"]},
+  {"question": "Why is p53 called the guardian of the genome?", "expected_sources": ["02_tp53"]},
+  {"question": "What is the difference between a driver mutation and a passenger mutation?", "expected_sources": ["01_driver_vs_passenger_mutations"]},
+  {"question": "Why does a BRAF inhibitor alone work poorly in BRAF V600E colorectal cancer?", "expected_sources": ["06_braf_v600e"]},
+  {"question": "Why do MSI-high tumors respond to immune checkpoint inhibitors?", "expected_sources": ["07_colorectal_cancer_apc_msi", "09_precision_oncology"]},
+  {"question": "What is a liquid biopsy and what are its limits?", "expected_sources": ["08_tumor_sequencing_ngs"]},
+  {"question": "What should a clinical team do with a variant of uncertain significance?", "expected_sources": ["10_variant_interpretation"]},
+  {"question": "What is the recommended chemotherapy dose for a 70 kg patient?", "expected_sources": []},
+  {"question": "Who won the football World Cup in 2022?", "expected_sources": []}
+]
